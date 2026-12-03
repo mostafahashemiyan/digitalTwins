@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102036" />
+  <meta name="description" content="Mostafa Hashemiyan's professional Digital Twin — ask about his AI engineering experience, projects, skills, education, and career." />
+  <title>Mostafa Hashemiyan | Digital Twin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="page-shell">
+    <header class="hero">
+      <div class="eyebrow"><span class="status-dot"></span> PROFESSIONAL AI TWIN</div>
+      <h1>Welcome to my <span>Digital Twin</span></h1>
+      <p>
+        A conversational profile for <strong>Mostafa Hashemiyan</strong>, grounded in my latest CV and career portfolio.
+        Ask about my experience, projects, technical stack, education, or professional impact.
+      </p>
+      <div class="hero-links">
+        <a href="portfolio.html">Full career portfolio</a>
+        <span>•</span>
+        <a href="assets/Mostafa_Hashemiyan_CV.pdf" target="_blank" rel="noopener">Latest CV</a>
+      </div>
+    </header>
+
+    <section class="twin-card" aria-label="Mostafa's Digital Twin chat">
+      <div class="twin-header">
+        <div class="bot-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="7" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v4M9 12h.01M15 12h.01M8 18v2M16 18v2M3 11h2M19 11h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h2>Mostafa's Digital Twin</h2>
+          <p>AI Engineer · Agentic AI · LLM Applications · ML Systems</p>
+        </div>
+        <div class="live-pill"><span></span> online</div>
+      </div>
+
+      <div id="chat" class="chat" aria-live="polite">
+        <div class="welcome-state" id="welcomeState">
+          <div class="avatar" aria-label="Mostafa Hashemiyan avatar">
+            <img src="assets/profile.jpg" alt="Mostafa Hashemiyan" onerror="this.remove(); this.parentElement.classList.add('fallback');" />
+            <span>MH</span>
+          </div>
+          <h3>Hello — I'm Mostafa's Digital Twin.</h3>
+          <p>I can answer questions about his professional background using the information in his CV and portfolio.</p>
+          <div class="quick-prompts" aria-label="Suggested questions">
+            <button type="button" data-prompt="What does Mostafa specialize in?">What does Mostafa specialize in?</button>
+            <button type="button" data-prompt="Tell me about the AIRING project and Mostafa's contribution.">Tell me about AIRING</button>
+            <button type="button" data-prompt="What did Mostafa do at Haier Europe?">Experience at Haier</button>
+            <button type="button" data-prompt="Summarize Mostafa's technical stack for a recruiter.">Technical stack</button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <label class="sr-only" for="messageInput">Ask Mostafa's Digital Twin</label>
+        <textarea id="messageInput" maxlength="1500" rows="1" placeholder="Ask about Mostafa's experience, projects, skills..." required></textarea>
+        <button id="sendButton" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 2 11 13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="m22 2-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="profile-strip" aria-label="Career highlights">
+      <div><strong>2 years</strong><span>ML & applied AI experience</span></div>
+      <div><strong>100+</strong><span>multilingual CVs processed</span></div>
+      <div><strong>18+</strong><span>specialized agents across key projects</span></div>
+      <div><strong>Milan</strong><span>based in Italy</span></div>
+    </section>
+
+    <footer>
+      <p>Mostafa Hashemiyan · Professional Digital Twin</p>
+      <div>
+        <a href="https://github.com/mostafahashemiyan" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/mostafa-hashemiyan-6182a1182/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:mostafa.hashemiyan@mail.polimi.it">Email</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
